@@ -7,6 +7,9 @@ is the lowest published figure I could find rather than the largest.
 Right now that reads as roughly **405 litres of water and 450 kWh every second**, which is an
 average draw of about 1.62 GW. Training is not included.
 
+**[Watch it run →](https://thirsty-ai-amber.vercel.app)** — the counters start from zero on load and
+catch up to the epoch, so give it two seconds before you judge the number.
+
 ## Why
 
 Search for how much water AI uses and you get two kinds of answer. One is a scary round number with
